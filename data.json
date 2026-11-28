@@ -1,25 +1,25 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-11-28T12:51:01+09:00",
+    "last_updated": "2026-11-29T06:09:07+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [],
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -78,10 +78,10 @@
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 90.84,
+      "value": 95.44,
       "unit": "$/bbl",
-      "change_1w": -1.24,
-      "change_1m": -21.23,
+      "change_1w": 3.76,
+      "change_1m": -17.24,
       "score": 65,
       "manual": false,
       "source": "Yahoo Finance"
@@ -202,19 +202,18 @@
       74,
       74,
       74,
-      74,
       75,
       74,
       75,
       74,
       75,
       75,
+      73,
       73,
       73,
       73
     ],
     "labels": [
-      "11-14",
       "11-15",
       "11-17",
       "11-18",
@@ -226,7 +225,8 @@
       "11-25",
       "11-26",
       "11-27",
-      "11-28"
+      "11-28",
+      "11-29"
     ]
   },
   "shale_cycle": {
@@ -254,19 +254,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "url": "Yahoo Finance",
         "error": null
       },
