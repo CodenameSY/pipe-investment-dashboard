@@ -1,25 +1,27 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-11-29T06:09:07+09:00",
+    "last_updated": "2026-12-01T19:46:16+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
-    "errors": [],
+    "errors": [
+      "EIA STEO auto: HTTPSConnectionPool(host='api.eia.gov', port=443): Read timed out. (read timeout=35)"
+    ],
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -36,10 +38,10 @@
         "error": null
       },
       "EIA STEO": {
-        "status": "AUTO",
+        "status": "STALE/FALLBACK",
         "date": "2026-10",
-        "url": "https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-10&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180",
-        "error": null
+        "url": null,
+        "error": "HTTPSConnectionPool(host='api.eia.gov', port=443): Read timed out. (read timeout=35)"
       },
       "HP IR": {
         "status": "AUTO",
@@ -69,28 +71,28 @@
   },
   "market": {
     "WTI": {
-      "value": 83.08,
+      "value": 83.82,
       "unit": "$/bbl",
-      "change_1w": -0.16,
-      "change_1m": -19.17,
+      "change_1w": 4.55,
+      "change_1m": -19.5,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 95.44,
+      "value": 89.68,
       "unit": "$/bbl",
-      "change_1w": 3.76,
-      "change_1m": -17.24,
-      "score": 65,
+      "change_1w": 0.35,
+      "change_1m": -23.77,
+      "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1333.9,
+      "value": 1326.48,
       "unit": "KRW",
-      "change_1w": -0.77,
-      "change_1m": -0.3,
+      "change_1w": -1.08,
+      "change_1m": 0.07,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
@@ -146,21 +148,21 @@
   "stocks": {
     "세아제강": {
       "ticker": "306200.KS",
-      "price": 104800.0,
-      "change_1w": -2.69,
-      "change_1m": -12.23
+      "price": 106500.0,
+      "change_1w": 2.6,
+      "change_1m": -14.53
     },
     "넥스틸": {
       "ticker": "092790.KS",
-      "price": 7500.0,
-      "change_1w": 2.04,
-      "change_1m": -29.58
+      "price": 7860.0,
+      "change_1w": 11.33,
+      "change_1m": -27.76
     },
     "휴스틸": {
       "ticker": "005010.KS",
-      "price": 2500.0,
-      "change_1w": -1.96,
-      "change_1m": -24.92
+      "price": 2615.0,
+      "change_1w": 9.19,
+      "change_1m": -24.75
     }
   },
   "score": {
@@ -177,7 +179,7 @@
       },
       "Oil": {
         "weight": 10,
-        "score": 68
+        "score": 72
       },
       "HRC Cost": {
         "weight": 10,
@@ -201,20 +203,19 @@
     "pipe_score": [
       74,
       74,
-      74,
       75,
       74,
       75,
       74,
       75,
       75,
+      73,
       73,
       73,
       73,
       73
     ],
     "labels": [
-      "11-15",
       "11-17",
       "11-18",
       "11-19",
@@ -226,7 +227,8 @@
       "11-26",
       "11-27",
       "11-28",
-      "11-29"
+      "11-29",
+      "12-01"
     ]
   },
   "shale_cycle": {
@@ -254,19 +256,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -283,10 +285,10 @@
         "error": null
       },
       "EIA STEO": {
-        "status": "AUTO",
+        "status": "STALE/FALLBACK",
         "date": "2026-10",
-        "url": "https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-10&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180",
-        "error": null
+        "url": null,
+        "error": "HTTPSConnectionPool(host='api.eia.gov', port=443): Read timed out. (read timeout=35)"
       },
       "HP IR": {
         "status": "AUTO",
