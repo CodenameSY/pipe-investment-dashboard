@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-01T19:46:16+09:00",
+    "last_updated": "2026-12-03T02:23:31+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [
       "EIA STEO auto: HTTPSConnectionPool(host='api.eia.gov', port=443): Read timed out. (read timeout=35)"
@@ -9,19 +9,19 @@
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -71,28 +71,28 @@
   },
   "market": {
     "WTI": {
-      "value": 83.82,
+      "value": 86.42,
       "unit": "$/bbl",
-      "change_1w": 4.55,
-      "change_1m": -19.5,
+      "change_1w": 5.33,
+      "change_1m": -10.41,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 89.68,
+      "value": 92.15,
       "unit": "$/bbl",
-      "change_1w": 0.35,
-      "change_1m": -23.77,
-      "score": 72,
+      "change_1w": 0.82,
+      "change_1m": -12.05,
+      "score": 65,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1326.48,
+      "value": 1325.66,
       "unit": "KRW",
-      "change_1w": -1.08,
-      "change_1m": 0.07,
+      "change_1w": -1.27,
+      "change_1m": -1.42,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
@@ -179,7 +179,7 @@
       },
       "Oil": {
         "weight": 10,
-        "score": 72
+        "score": 68
       },
       "HRC Cost": {
         "weight": 10,
@@ -202,13 +202,13 @@
   "history": {
     "pipe_score": [
       74,
-      74,
       75,
       74,
       75,
       74,
       75,
       75,
+      73,
       73,
       73,
       73,
@@ -216,7 +216,6 @@
       73
     ],
     "labels": [
-      "11-17",
       "11-18",
       "11-19",
       "11-20",
@@ -228,7 +227,8 @@
       "11-27",
       "11-28",
       "11-29",
-      "12-01"
+      "12-01",
+      "12-03"
     ]
   },
   "shale_cycle": {
@@ -256,19 +256,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "url": "Yahoo Finance",
         "error": null
       },
