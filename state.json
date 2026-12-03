@@ -21,22 +21,7 @@
       ]
     }
   },
-  "pending": {
-    "chunks": [
-      {
-        "status": "sent",
-        "telegram_message_id": 9,
-        "text": "[2bf8d93b91 1/1]\n에너지 브리프 | 2026-12-03 UTC\n\n핵심 변화\nWTI 2026-11-24 $82.24 → 2026-12-01 $86.72 (+4.48달러, +5.4%).\n\nLand\nSEC 수집 실패: HP, PTEN\nUS_RIGS: 607 (2026-11-25, 관측일·재게시 자료)\nhttps://www.aogr.com/web-exclusives/us-rig-count/2026\n\nServices\nSEC 수집 실패: HAL, SLB, WFRD, BKR\n\nOffshore\nSEC 수집 실패: NE, SDRL, RIG, VAL\n\n유가 연결\nWTI 현물 가격 변화는 업스트림 지출과 서비스 수요에 간접적으로 작용할 수 있습니다. 개별 기업 영향은 공시에서 확인해야 합니다.\nhttps://fred.stlouisfed.org/series/DCOILWTICO\n\n자료 상태\n수집 실패: sec:HP, sec:PTEN, sec:HAL, sec:SLB, sec:WFRD, sec:RIG, sec:NE, sec:SDRL, sec:VAL, sec:BKR, ir:RIG, rig:PERMIAN_RIGS, rig:HAYNESVILLE_RIGS. 해당 자료는 이번 판단에서 제외했습니다.\n\n미확보: WTI 12~24개월 곡선, frac spread, LNG 일별 feedgas, 업계 전체 offshore 가동률/dayrate, FPSO/subsea FID 전수 감시.\n\n투자판단\n공시 원문에서 계약 규모·마진·가이던스와 일회성 항목을 확인하기 전에는 실적 또는 주가 방향을 단정하지 않습니다."
-      }
-    ],
-    "created": "2026-12-03",
-    "filing_ids": [],
-    "rig": null,
-    "wti": {
-      "date": "2026-12-01",
-      "price": 86.72
-    }
-  },
+  "pending": null,
   "rig_baseline": {
     "date": "2026-10-23",
     "value": 603
@@ -46,7 +31,7 @@
   ],
   "version": 1,
   "wti_baseline": {
-    "date": "2026-11-24",
-    "price": 82.24
+    "date": "2026-12-01",
+    "price": 86.72
   }
 }
