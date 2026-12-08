@@ -1,25 +1,25 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-06T06:22:50+09:00",
+    "last_updated": "2026-12-08T16:37:25+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [],
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -69,28 +69,28 @@
   },
   "market": {
     "WTI": {
-      "value": 83.15,
+      "value": 81.17,
       "unit": "$/bbl",
-      "change_1w": 0.08,
-      "change_1m": -5.64,
+      "change_1w": -6.06,
+      "change_1m": -10.64,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 91.63,
+      "value": 89.47,
       "unit": "$/bbl",
-      "change_1w": -3.99,
-      "change_1m": -3.16,
-      "score": 65,
+      "change_1w": -5.61,
+      "change_1m": -9.0,
+      "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1322.7,
+      "value": 1320.8,
       "unit": "KRW",
-      "change_1w": -0.66,
-      "change_1m": -2.48,
+      "change_1w": -0.24,
+      "change_1m": -3.07,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
@@ -146,21 +146,21 @@
   "stocks": {
     "세아제강": {
       "ticker": "306200.KS",
-      "price": 104500.0,
-      "change_1w": -0.29,
-      "change_1m": -10.68
+      "price": 117300.0,
+      "change_1w": 10.14,
+      "change_1m": 2.62
     },
     "넥스틸": {
       "ticker": "092790.KS",
-      "price": 8210.0,
-      "change_1w": 9.47,
-      "change_1m": -16.31
+      "price": 8860.0,
+      "change_1w": 12.72,
+      "change_1m": -6.24
     },
     "휴스틸": {
       "ticker": "005010.KS",
-      "price": 2725.0,
-      "change_1w": 9.0,
-      "change_1m": -19.38
+      "price": 3165.0,
+      "change_1w": 21.03,
+      "change_1m": -5.24
     }
   },
   "score": {
@@ -177,7 +177,7 @@
       },
       "Oil": {
         "weight": 10,
-        "score": 68
+        "score": 72
       },
       "HRC Cost": {
         "weight": 10,
@@ -199,7 +199,6 @@
   },
   "history": {
     "pipe_score": [
-      75,
       74,
       75,
       75,
@@ -211,10 +210,10 @@
       73,
       73,
       73,
+      73,
       73
     ],
     "labels": [
-      "11-21",
       "11-22",
       "11-24",
       "11-25",
@@ -226,7 +225,8 @@
       "12-03",
       "12-04",
       "12-05",
-      "12-06"
+      "12-06",
+      "12-08"
     ]
   },
   "shale_cycle": {
@@ -254,19 +254,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "url": "Yahoo Finance",
         "error": null
       },

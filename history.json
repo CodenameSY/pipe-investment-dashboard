@@ -2156,6 +2156,33 @@
       "US_HRC": 1379.0,
       "US_OCTG": 2325.0,
       "OCTG_HRC_SPREAD": 946.0
+    },
+    {
+      "date": "2026-12-07",
+      "WTI": 81.59,
+      "BRENT": 89.89,
+      "USDKRW": 1315.91
+    },
+    {
+      "date": "2026-12-08",
+      "WTI": 81.17,
+      "BRENT": 89.47,
+      "USDKRW": 1320.8,
+      "PIPE_SCORE": 73,
+      "PERMIAN_PERIOD": "2026-10",
+      "PERMIAN_DUC": 831.0,
+      "PERMIAN_COMPLETIONS_Q": null,
+      "PERMIAN_MONTHLY_COMPLETIONS": 500.0,
+      "PERMIAN_RIGS": 267,
+      "DUC_COVER": 1.66,
+      "HP_MARGIN_DAY": 18669,
+      "HP_ACTIVE_RIGS": 142,
+      "PTEN_COMPLETION_GP": 123.0,
+      "US_RIGS": 607,
+      "OIL_RIGS": 470,
+      "US_HRC": 1379.0,
+      "US_OCTG": 2325.0,
+      "OCTG_HRC_SPREAD": 946.0
     }
   ],
   "permian_monthly": [
