@@ -1,25 +1,25 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-08T16:37:25+09:00",
+    "last_updated": "2026-12-09T15:39:41+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [],
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -37,7 +37,7 @@
       },
       "EIA STEO": {
         "status": "AUTO",
-        "date": "2026-10",
+        "date": "2026-11",
         "url": "https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180",
         "error": null
       },
@@ -69,28 +69,28 @@
   },
   "market": {
     "WTI": {
-      "value": 81.17,
+      "value": 82.08,
       "unit": "$/bbl",
-      "change_1w": -6.06,
-      "change_1m": -10.64,
+      "change_1w": -5.64,
+      "change_1m": -5.49,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 89.47,
+      "value": 88.21,
       "unit": "$/bbl",
-      "change_1w": -5.61,
-      "change_1m": -9.0,
+      "change_1w": -7.47,
+      "change_1m": -4.71,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1320.8,
+      "value": 1320.08,
       "unit": "KRW",
-      "change_1w": -0.24,
-      "change_1m": -3.07,
+      "change_1w": -0.56,
+      "change_1m": -1.77,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
@@ -146,21 +146,21 @@
   "stocks": {
     "세아제강": {
       "ticker": "306200.KS",
-      "price": 117300.0,
-      "change_1w": 10.14,
-      "change_1m": 2.62
+      "price": 116700.0,
+      "change_1w": 9.68,
+      "change_1m": 0.86
     },
     "넥스틸": {
       "ticker": "092790.KS",
-      "price": 8860.0,
-      "change_1w": 12.72,
-      "change_1m": -6.24
+      "price": 8620.0,
+      "change_1w": 5.51,
+      "change_1m": -12.13
     },
     "휴스틸": {
       "ticker": "005010.KS",
-      "price": 3165.0,
-      "change_1w": 21.03,
-      "change_1m": -5.24
+      "price": 3080.0,
+      "change_1w": 13.65,
+      "change_1m": -10.98
     }
   },
   "score": {
@@ -199,9 +199,9 @@
   },
   "history": {
     "pipe_score": [
-      74,
       75,
       75,
+      73,
       73,
       73,
       73,
@@ -214,7 +214,6 @@
       73
     ],
     "labels": [
-      "11-22",
       "11-24",
       "11-25",
       "11-26",
@@ -226,17 +225,18 @@
       "12-04",
       "12-05",
       "12-06",
-      "12-08"
+      "12-08",
+      "12-09"
     ]
   },
   "shale_cycle": {
     "signal": "SHALE CYCLE CONFIRMED",
     "score": 81,
-    "PERMIAN_DUC": 831.0,
-    "PERMIAN_COMPLETIONS": 500.0,
+    "PERMIAN_DUC": 871.0,
+    "PERMIAN_COMPLETIONS": 508.0,
     "PERMIAN_COMPLETIONS_Q": null,
-    "DUC_COVER": 1.66,
-    "DUC_CHANGE": 1.96,
+    "DUC_COVER": 1.71,
+    "DUC_CHANGE": 2.11,
     "PERMIAN_RIGS": 267,
     "FRAC_SPREAD": null,
     "HP_ACTIVE_RIGS": 142,
@@ -254,19 +254,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -284,7 +284,7 @@
       },
       "EIA STEO": {
         "status": "AUTO",
-        "date": "2026-10",
+        "date": "2026-11",
         "url": "https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180",
         "error": null
       },
@@ -314,10 +314,10 @@
       }
     },
     "as_of": {
-      "PERMIAN_DUC": "2026-10 EIA STEO monthly",
+      "PERMIAN_DUC": "2026-11 EIA STEO monthly",
       "HP": "FY2026 Q3",
       "PTEN": "2026 Q3 guidance / 2026 Q2 commentary"
     },
-    "PERMIAN_PERIOD": "2026-10"
+    "PERMIAN_PERIOD": "2026-11"
   }
 }

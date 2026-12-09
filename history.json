@@ -2165,9 +2165,9 @@
     },
     {
       "date": "2026-12-08",
-      "WTI": 81.17,
-      "BRENT": 89.47,
-      "USDKRW": 1320.8,
+      "WTI": 82.29,
+      "BRENT": 90.75,
+      "USDKRW": 1311.71,
       "PIPE_SCORE": 73,
       "PERMIAN_PERIOD": "2026-10",
       "PERMIAN_DUC": 831.0,
@@ -2183,368 +2183,389 @@
       "US_HRC": 1379.0,
       "US_OCTG": 2325.0,
       "OCTG_HRC_SPREAD": 946.0
+    },
+    {
+      "date": "2026-12-09",
+      "WTI": 82.08,
+      "BRENT": 88.21,
+      "USDKRW": 1320.08,
+      "PIPE_SCORE": 73,
+      "PERMIAN_PERIOD": "2026-11",
+      "PERMIAN_DUC": 871.0,
+      "PERMIAN_COMPLETIONS_Q": null,
+      "PERMIAN_MONTHLY_COMPLETIONS": 508.0,
+      "PERMIAN_RIGS": 267,
+      "DUC_COVER": 1.71,
+      "HP_MARGIN_DAY": 18669,
+      "HP_ACTIVE_RIGS": 142,
+      "PTEN_COMPLETION_GP": 123.0,
+      "US_RIGS": 607,
+      "OIL_RIGS": 470,
+      "US_HRC": 1379.0,
+      "US_OCTG": 2325.0,
+      "OCTG_HRC_SPREAD": 946.0
     }
   ],
   "permian_monthly": [
     {
-      "period": "2021-11",
-      "PERMIAN_DUC": 2792.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 447.0,
-      "DUC_COVER": 6.25
-    },
-    {
       "period": "2021-12",
-      "PERMIAN_DUC": 2699.0,
+      "PERMIAN_DUC": 2729.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 486.0,
-      "DUC_COVER": 5.55
+      "DUC_COVER": 5.62
     },
     {
       "period": "2022-01",
-      "PERMIAN_DUC": 2647.0,
+      "PERMIAN_DUC": 2678.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 454.0,
-      "DUC_COVER": 5.83
+      "DUC_COVER": 5.9
     },
     {
       "period": "2022-02",
-      "PERMIAN_DUC": 2630.0,
+      "PERMIAN_DUC": 2661.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 435.0,
-      "DUC_COVER": 6.05
+      "DUC_COVER": 6.12
     },
     {
       "period": "2022-03",
-      "PERMIAN_DUC": 2589.0,
+      "PERMIAN_DUC": 2620.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 477.0,
-      "DUC_COVER": 5.43
+      "DUC_COVER": 5.49
     },
     {
       "period": "2022-04",
-      "PERMIAN_DUC": 2544.0,
+      "PERMIAN_DUC": 2576.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 512.0,
-      "DUC_COVER": 4.97
+      "DUC_COVER": 5.03
     },
     {
       "period": "2022-05",
-      "PERMIAN_DUC": 2520.0,
+      "PERMIAN_DUC": 2552.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 503.0,
-      "DUC_COVER": 5.01
+      "DUC_COVER": 5.07
     },
     {
       "period": "2022-06",
-      "PERMIAN_DUC": 2470.0,
+      "PERMIAN_DUC": 2502.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 538.0,
-      "DUC_COVER": 4.59
+      "DUC_COVER": 4.65
     },
     {
       "period": "2022-07",
-      "PERMIAN_DUC": 2420.0,
+      "PERMIAN_DUC": 2453.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 554.0,
-      "DUC_COVER": 4.37
+      "DUC_COVER": 4.43
     },
     {
       "period": "2022-08",
-      "PERMIAN_DUC": 2355.0,
+      "PERMIAN_DUC": 2389.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 564.0,
-      "DUC_COVER": 4.18
+      "DUC_COVER": 4.24
     },
     {
       "period": "2022-09",
-      "PERMIAN_DUC": 2337.0,
+      "PERMIAN_DUC": 2370.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 523.0,
-      "DUC_COVER": 4.47
+      "DUC_COVER": 4.53
     },
     {
       "period": "2022-10",
-      "PERMIAN_DUC": 2261.0,
+      "PERMIAN_DUC": 2295.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 585.0,
-      "DUC_COVER": 3.86
+      "DUC_COVER": 3.92
     },
     {
       "period": "2022-11",
-      "PERMIAN_DUC": 2247.0,
+      "PERMIAN_DUC": 2282.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 531.0,
+      "DUC_COVER": 4.3
+    },
+    {
+      "period": "2022-12",
+      "PERMIAN_DUC": 2299.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 506.0,
+      "DUC_COVER": 4.54
+    },
+    {
+      "period": "2023-01",
+      "PERMIAN_DUC": 2272.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 554.0,
+      "DUC_COVER": 4.1
+    },
+    {
+      "period": "2023-02",
+      "PERMIAN_DUC": 2350.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 449.0,
+      "DUC_COVER": 5.23
+    },
+    {
+      "period": "2023-03",
+      "PERMIAN_DUC": 2283.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 590.0,
+      "DUC_COVER": 3.87
+    },
+    {
+      "period": "2023-04",
+      "PERMIAN_DUC": 2272.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 542.0,
+      "DUC_COVER": 4.19
+    },
+    {
+      "period": "2023-05",
+      "PERMIAN_DUC": 2234.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 561.0,
+      "DUC_COVER": 3.98
+    },
+    {
+      "period": "2023-06",
+      "PERMIAN_DUC": 2274.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 475.0,
+      "DUC_COVER": 4.79
+    },
+    {
+      "period": "2023-07",
+      "PERMIAN_DUC": 2246.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 531.0,
       "DUC_COVER": 4.23
     },
     {
-      "period": "2022-12",
-      "PERMIAN_DUC": 2264.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 506.0,
-      "DUC_COVER": 4.47
-    },
-    {
-      "period": "2023-01",
-      "PERMIAN_DUC": 2236.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 554.0,
-      "DUC_COVER": 4.04
-    },
-    {
-      "period": "2023-02",
-      "PERMIAN_DUC": 2314.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 449.0,
-      "DUC_COVER": 5.15
-    },
-    {
-      "period": "2023-03",
-      "PERMIAN_DUC": 2246.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 590.0,
-      "DUC_COVER": 3.81
-    },
-    {
-      "period": "2023-04",
-      "PERMIAN_DUC": 2235.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 542.0,
-      "DUC_COVER": 4.12
-    },
-    {
-      "period": "2023-05",
-      "PERMIAN_DUC": 2197.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 561.0,
-      "DUC_COVER": 3.92
-    },
-    {
-      "period": "2023-06",
-      "PERMIAN_DUC": 2237.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 475.0,
-      "DUC_COVER": 4.71
-    },
-    {
-      "period": "2023-07",
-      "PERMIAN_DUC": 2208.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 531.0,
-      "DUC_COVER": 4.16
-    },
-    {
       "period": "2023-08",
-      "PERMIAN_DUC": 2168.0,
+      "PERMIAN_DUC": 2206.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 527.0,
-      "DUC_COVER": 4.11
+      "DUC_COVER": 4.19
     },
     {
       "period": "2023-09",
-      "PERMIAN_DUC": 2169.0,
+      "PERMIAN_DUC": 2207.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 477.0,
-      "DUC_COVER": 4.55
+      "DUC_COVER": 4.63
     },
     {
       "period": "2023-10",
-      "PERMIAN_DUC": 2065.0,
+      "PERMIAN_DUC": 2105.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 570.0,
-      "DUC_COVER": 3.62
+      "DUC_COVER": 3.69
     },
     {
       "period": "2023-11",
-      "PERMIAN_DUC": 2078.0,
+      "PERMIAN_DUC": 2117.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 457.0,
-      "DUC_COVER": 4.55
+      "DUC_COVER": 4.63
     },
     {
       "period": "2023-12",
-      "PERMIAN_DUC": 2088.0,
+      "PERMIAN_DUC": 2128.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 459.0,
-      "DUC_COVER": 4.55
+      "DUC_COVER": 4.64
     },
     {
       "period": "2024-01",
-      "PERMIAN_DUC": 2061.0,
+      "PERMIAN_DUC": 2101.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 495.0,
-      "DUC_COVER": 4.16
+      "DUC_COVER": 4.24
     },
     {
       "period": "2024-02",
-      "PERMIAN_DUC": 1983.0,
+      "PERMIAN_DUC": 2024.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 551.0,
-      "DUC_COVER": 3.6
+      "DUC_COVER": 3.67
     },
     {
       "period": "2024-03",
-      "PERMIAN_DUC": 1944.0,
+      "PERMIAN_DUC": 1985.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 517.0,
-      "DUC_COVER": 3.76
+      "DUC_COVER": 3.84
     },
     {
       "period": "2024-04",
-      "PERMIAN_DUC": 1867.0,
+      "PERMIAN_DUC": 1909.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 555.0,
-      "DUC_COVER": 3.36
+      "DUC_COVER": 3.44
     },
     {
       "period": "2024-05",
-      "PERMIAN_DUC": 1818.0,
+      "PERMIAN_DUC": 1860.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 524.0,
-      "DUC_COVER": 3.47
+      "DUC_COVER": 3.55
     },
     {
       "period": "2024-06",
-      "PERMIAN_DUC": 1804.0,
+      "PERMIAN_DUC": 1846.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 482.0,
-      "DUC_COVER": 3.74
+      "DUC_COVER": 3.83
     },
     {
       "period": "2024-07",
-      "PERMIAN_DUC": 1677.0,
+      "PERMIAN_DUC": 1719.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 592.0,
-      "DUC_COVER": 2.83
+      "DUC_COVER": 2.9
     },
     {
       "period": "2024-08",
-      "PERMIAN_DUC": 1610.0,
+      "PERMIAN_DUC": 1654.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 532.0,
-      "DUC_COVER": 3.03
+      "DUC_COVER": 3.11
     },
     {
       "period": "2024-09",
-      "PERMIAN_DUC": 1592.0,
+      "PERMIAN_DUC": 1636.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 487.0,
-      "DUC_COVER": 3.27
+      "DUC_COVER": 3.36
     },
     {
       "period": "2024-10",
-      "PERMIAN_DUC": 1536.0,
+      "PERMIAN_DUC": 1580.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 526.0,
-      "DUC_COVER": 2.92
+      "DUC_COVER": 3.0
     },
     {
       "period": "2024-11",
-      "PERMIAN_DUC": 1494.0,
+      "PERMIAN_DUC": 1538.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 512.0,
-      "DUC_COVER": 2.92
+      "DUC_COVER": 3.0
     },
     {
       "period": "2024-12",
-      "PERMIAN_DUC": 1511.0,
+      "PERMIAN_DUC": 1556.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 456.0,
-      "DUC_COVER": 3.31
+      "DUC_COVER": 3.41
     },
     {
       "period": "2025-01",
-      "PERMIAN_DUC": 1458.0,
+      "PERMIAN_DUC": 1504.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 527.0,
-      "DUC_COVER": 2.77
+      "DUC_COVER": 2.85
     },
     {
       "period": "2025-02",
-      "PERMIAN_DUC": 1415.0,
+      "PERMIAN_DUC": 1461.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 524.0,
-      "DUC_COVER": 2.7
+      "DUC_COVER": 2.79
     },
     {
       "period": "2025-03",
-      "PERMIAN_DUC": 1398.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 506.0,
-      "DUC_COVER": 2.76
+      "PERMIAN_DUC": 1442.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 508.0,
+      "DUC_COVER": 2.84
     },
     {
       "period": "2025-04",
-      "PERMIAN_DUC": 1292.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 582.0,
-      "DUC_COVER": 2.22
-    },
-    {
-      "period": "2025-05",
-      "PERMIAN_DUC": 1273.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 492.0,
-      "DUC_COVER": 2.59
-    },
-    {
-      "period": "2025-06",
-      "PERMIAN_DUC": 1270.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 462.0,
-      "DUC_COVER": 2.75
-    },
-    {
-      "period": "2025-07",
-      "PERMIAN_DUC": 1290.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 426.0,
-      "DUC_COVER": 3.03
-    },
-    {
-      "period": "2025-08",
-      "PERMIAN_DUC": 1182.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 545.0,
-      "DUC_COVER": 2.17
-    },
-    {
-      "period": "2025-09",
-      "PERMIAN_DUC": 1126.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 491.0,
+      "PERMIAN_DUC": 1336.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 583.0,
       "DUC_COVER": 2.29
     },
     {
-      "period": "2025-10",
-      "PERMIAN_DUC": 1098.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 468.0,
+      "period": "2025-05",
+      "PERMIAN_DUC": 1317.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 492.0,
+      "DUC_COVER": 2.68
+    },
+    {
+      "period": "2025-06",
+      "PERMIAN_DUC": 1310.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 466.0,
+      "DUC_COVER": 2.81
+    },
+    {
+      "period": "2025-07",
+      "PERMIAN_DUC": 1317.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 439.0,
+      "DUC_COVER": 3.0
+    },
+    {
+      "period": "2025-08",
+      "PERMIAN_DUC": 1208.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 547.0,
+      "DUC_COVER": 2.21
+    },
+    {
+      "period": "2025-09",
+      "PERMIAN_DUC": 1152.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 491.0,
       "DUC_COVER": 2.35
     },
     {
-      "period": "2025-11",
-      "PERMIAN_DUC": 1019.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 525.0,
-      "DUC_COVER": 1.94
+      "period": "2025-10",
+      "PERMIAN_DUC": 1125.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 468.0,
+      "DUC_COVER": 2.4
     },
     {
-      "period": "2025-12",
-      "PERMIAN_DUC": 967.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 497.0,
+      "period": "2025-11",
+      "PERMIAN_DUC": 1039.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 532.0,
       "DUC_COVER": 1.95
     },
     {
+      "period": "2025-12",
+      "PERMIAN_DUC": 991.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 494.0,
+      "DUC_COVER": 2.01
+    },
+    {
       "period": "2026-01",
-      "PERMIAN_DUC": 965.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 444.0,
-      "DUC_COVER": 2.17
+      "PERMIAN_DUC": 993.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 439.0,
+      "DUC_COVER": 2.26
     },
     {
       "period": "2026-02",
-      "PERMIAN_DUC": 922.0,
+      "PERMIAN_DUC": 951.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 480.0,
-      "DUC_COVER": 1.92
+      "DUC_COVER": 1.98
     },
     {
       "period": "2026-03",
-      "PERMIAN_DUC": 883.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 482.0,
+      "PERMIAN_DUC": 902.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 493.0,
       "DUC_COVER": 1.83
     },
     {
       "period": "2026-04",
-      "PERMIAN_DUC": 829.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 500.0,
-      "DUC_COVER": 1.66
+      "PERMIAN_DUC": 843.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 505.0,
+      "DUC_COVER": 1.67
     },
     {
       "period": "2026-05",
-      "PERMIAN_DUC": 802.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 485.0,
-      "DUC_COVER": 1.65
+      "PERMIAN_DUC": 822.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 480.0,
+      "DUC_COVER": 1.71
     },
     {
       "period": "2026-06",
-      "PERMIAN_DUC": 786.0,
+      "PERMIAN_DUC": 806.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 495.0,
-      "DUC_COVER": 1.59
-    },
-    {
-      "period": "2026-07",
-      "PERMIAN_DUC": 787.0,
-      "PERMIAN_MONTHLY_COMPLETIONS": 484.0,
       "DUC_COVER": 1.63
     },
     {
+      "period": "2026-07",
+      "PERMIAN_DUC": 807.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 484.0,
+      "DUC_COVER": 1.67
+    },
+    {
       "period": "2026-08",
-      "PERMIAN_DUC": 800.0,
+      "PERMIAN_DUC": 821.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 488.0,
-      "DUC_COVER": 1.64
+      "DUC_COVER": 1.68
     },
     {
       "period": "2026-09",
-      "PERMIAN_DUC": 815.0,
+      "PERMIAN_DUC": 837.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 492.0,
-      "DUC_COVER": 1.66
+      "DUC_COVER": 1.7
     },
     {
       "period": "2026-10",
-      "PERMIAN_DUC": 831.0,
+      "PERMIAN_DUC": 853.0,
       "PERMIAN_MONTHLY_COMPLETIONS": 500.0,
-      "DUC_COVER": 1.66
+      "DUC_COVER": 1.71
+    },
+    {
+      "period": "2026-11",
+      "PERMIAN_DUC": 871.0,
+      "PERMIAN_MONTHLY_COMPLETIONS": 508.0,
+      "DUC_COVER": 1.71
     }
   ],
   "permian_monthly_source": "https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180"
