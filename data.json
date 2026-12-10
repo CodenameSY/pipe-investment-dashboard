@@ -1,25 +1,25 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-09T15:39:41+09:00",
+    "last_updated": "2026-12-10T19:20:03+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [],
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -55,7 +55,7 @@
       },
       "SteelBenchmarker HRC": {
         "status": "AUTO",
-        "date": "November 25, 2026",
+        "date": "December 9, 2026",
         "url": "https://steelbenchmarker.com/history.pdf",
         "error": null
       },
@@ -69,28 +69,28 @@
   },
   "market": {
     "WTI": {
-      "value": 82.08,
+      "value": 82.41,
       "unit": "$/bbl",
-      "change_1w": -5.64,
-      "change_1m": -5.49,
+      "change_1w": -2.31,
+      "change_1m": -4.22,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 88.21,
+      "value": 90.27,
       "unit": "$/bbl",
-      "change_1w": -7.47,
-      "change_1m": -4.71,
-      "score": 72,
+      "change_1w": -2.87,
+      "change_1m": -1.33,
+      "score": 65,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1320.08,
+      "value": 1321.21,
       "unit": "KRW",
-      "change_1w": -0.56,
-      "change_1m": -1.77,
+      "change_1w": -0.33,
+      "change_1m": -1.54,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
@@ -118,13 +118,13 @@
       "change_1m": 1.51
     },
     "US_HRC": {
-      "value": 1379.0,
+      "value": 1400.0,
       "unit": "$/st",
-      "change_1m": 12.02,
+      "change_1m": 10.94,
       "score": 42,
       "manual": false,
       "source": "SteelBenchmarker",
-      "source_date": "November 25, 2026",
+      "source_date": "December 9, 2026",
       "source_url": "https://steelbenchmarker.com/history.pdf"
     },
     "US_OCTG": {
@@ -136,9 +136,9 @@
       "source": "config.json/manual"
     },
     "OCTG_HRC_SPREAD": {
-      "value": 946.0,
+      "value": 925.0,
       "unit": "$/st",
-      "change_1m": -13.53,
+      "change_1m": -12.98,
       "score": 82,
       "derived": true
     }
@@ -146,21 +146,21 @@
   "stocks": {
     "세아제강": {
       "ticker": "306200.KS",
-      "price": 116700.0,
-      "change_1w": 9.68,
-      "change_1m": 0.86
+      "price": 116500.0,
+      "change_1w": 6.88,
+      "change_1m": 0.0
     },
     "넥스틸": {
       "ticker": "092790.KS",
-      "price": 8620.0,
-      "change_1w": 5.51,
-      "change_1m": -12.13
+      "price": 8600.0,
+      "change_1w": -0.92,
+      "change_1m": -14.26
     },
     "휴스틸": {
       "ticker": "005010.KS",
-      "price": 3080.0,
-      "change_1w": 13.65,
-      "change_1m": -10.98
+      "price": 3000.0,
+      "change_1w": 5.82,
+      "change_1m": -14.29
     }
   },
   "score": {
@@ -177,7 +177,7 @@
       },
       "Oil": {
         "weight": 10,
-        "score": 72
+        "score": 68
       },
       "HRC Cost": {
         "weight": 10,
@@ -200,7 +200,7 @@
   "history": {
     "pipe_score": [
       75,
-      75,
+      73,
       73,
       73,
       73,
@@ -214,7 +214,6 @@
       73
     ],
     "labels": [
-      "11-24",
       "11-25",
       "11-26",
       "11-27",
@@ -226,7 +225,8 @@
       "12-05",
       "12-06",
       "12-08",
-      "12-09"
+      "12-09",
+      "12-10"
     ]
   },
   "shale_cycle": {
@@ -254,19 +254,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -302,7 +302,7 @@
       },
       "SteelBenchmarker HRC": {
         "status": "AUTO",
-        "date": "November 25, 2026",
+        "date": "December 9, 2026",
         "url": "https://steelbenchmarker.com/history.pdf",
         "error": null
       },
