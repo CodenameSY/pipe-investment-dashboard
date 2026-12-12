@@ -1,31 +1,31 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-11T20:31:38+09:00",
+    "last_updated": "2026-12-12T20:48:55+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [],
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "url": "Yahoo Finance",
         "error": null
       },
       "Rig Count": {
         "status": "AUTO",
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "url": "https://www.aogr.com/web-exclusives/us-rig-count/2026",
         "error": null
       },
@@ -69,53 +69,53 @@
   },
   "market": {
     "WTI": {
-      "value": 77.57,
+      "value": 77.2,
       "unit": "$/bbl",
-      "change_1w": -6.71,
-      "change_1m": -10.35,
+      "change_1w": -7.16,
+      "change_1m": -10.78,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 83.69,
+      "value": 84.77,
       "unit": "$/bbl",
-      "change_1w": -8.67,
-      "change_1m": -9.78,
+      "change_1w": -7.49,
+      "change_1m": -8.61,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1323.74,
+      "value": 1323.7,
       "unit": "KRW",
-      "change_1w": 0.56,
-      "change_1m": -0.94,
+      "change_1w": 0.59,
+      "change_1m": -0.76,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "US_RIGS": {
-      "value": 607,
+      "value": 608,
       "unit": "rigs",
-      "change_1w": 0,
+      "change_1w": 1,
       "change_4w": 11,
       "score": 76,
       "manual": false,
       "source": "AOGR / Baker Hughes data",
-      "source_date": "2026-12-04",
-      "change_1m": 0.5
+      "source_date": "2026-12-11",
+      "change_1m": 1.16
     },
     "OIL_RIGS": {
-      "value": 470,
+      "value": 472,
       "unit": "rigs",
-      "change_1w": 0,
+      "change_1w": 2,
       "change_4w": 9,
       "score": 78,
       "manual": false,
       "source": "AOGR / Baker Hughes data",
-      "source_date": "2026-12-04",
-      "change_1m": 1.51
+      "source_date": "2026-12-11",
+      "change_1m": 1.94
     },
     "US_HRC": {
       "value": 1400.0,
@@ -214,7 +214,6 @@
       73
     ],
     "labels": [
-      "11-26",
       "11-27",
       "11-28",
       "11-29",
@@ -226,7 +225,8 @@
       "12-08",
       "12-09",
       "12-10",
-      "12-11"
+      "12-11",
+      "12-12"
     ]
   },
   "shale_cycle": {
@@ -254,25 +254,25 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "url": "Yahoo Finance",
         "error": null
       },
       "Rig Count": {
         "status": "AUTO",
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "url": "https://www.aogr.com/web-exclusives/us-rig-count/2026",
         "error": null
       },
