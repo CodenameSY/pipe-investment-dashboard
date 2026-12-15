@@ -2229,7 +2229,7 @@
     {
       "date": "2026-12-11",
       "WTI": 77.2,
-      "BRENT": 83.04,
+      "BRENT": 84.77,
       "USDKRW": 1325.91,
       "PIPE_SCORE": 73,
       "PERMIAN_PERIOD": "2026-11",
@@ -2283,6 +2283,39 @@
       "PTEN_COMPLETION_GP": 123.0,
       "WTI": 77.2,
       "BRENT": 83.04,
+      "US_RIGS": 608,
+      "OIL_RIGS": 472,
+      "US_HRC": 1400.0,
+      "US_OCTG": 2325.0,
+      "OCTG_HRC_SPREAD": 925.0
+    },
+    {
+      "date": "2026-12-14",
+      "WTI": 77.52,
+      "BRENT": 84.78,
+      "USDKRW": 1323.3199
+    },
+    {
+      "date": "2026-12-15",
+      "WTI": 76.18,
+      "BRENT": 81.96,
+      "USDKRW": 1339.72
+    },
+    {
+      "date": "2026-12-16",
+      "PIPE_SCORE": 73,
+      "PERMIAN_PERIOD": "2026-11",
+      "PERMIAN_DUC": 871.0,
+      "PERMIAN_COMPLETIONS_Q": null,
+      "PERMIAN_MONTHLY_COMPLETIONS": 508.0,
+      "PERMIAN_RIGS": 267,
+      "DUC_COVER": 1.71,
+      "HP_MARGIN_DAY": 18669,
+      "HP_ACTIVE_RIGS": 142,
+      "PTEN_COMPLETION_GP": 123.0,
+      "WTI": 76.18,
+      "BRENT": 81.96,
+      "USDKRW": 1339.72,
       "US_RIGS": 608,
       "OIL_RIGS": 472,
       "US_HRC": 1400.0,
