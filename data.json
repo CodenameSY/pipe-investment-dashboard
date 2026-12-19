@@ -1,31 +1,33 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-18T10:26:28+09:00",
+    "last_updated": "2026-12-19T10:12:26+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
-    "errors": [],
+    "errors": [
+      "EIA STEO auto: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180"
+    ],
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "url": "Yahoo Finance",
         "error": null
       },
       "Rig Count": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "url": "https://www.aogr.com/web-exclusives/us-rig-count/2026",
         "error": null
       },
@@ -36,10 +38,10 @@
         "error": null
       },
       "EIA STEO": {
-        "status": "AUTO",
+        "status": "STALE/FALLBACK",
         "date": "2026-11",
-        "url": "https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180",
-        "error": null
+        "url": null,
+        "error": "403 Client Error: Forbidden for url: https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RI"
       },
       "HP IR": {
         "status": "AUTO",
@@ -69,53 +71,53 @@
   },
   "market": {
     "WTI": {
-      "value": 80.4,
+      "value": 81.05,
       "unit": "$/bbl",
-      "change_1w": -1.84,
-      "change_1m": -6.52,
+      "change_1w": 4.99,
+      "change_1m": -2.65,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 87.24,
+      "value": 88.23,
       "unit": "$/bbl",
-      "change_1w": -3.26,
-      "change_1m": -6.33,
+      "change_1w": 4.08,
+      "change_1m": -4.05,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1341.08,
+      "value": 1344.02,
       "unit": "KRW",
-      "change_1w": 1.14,
-      "change_1m": 0.8,
+      "change_1w": 1.56,
+      "change_1m": 0.69,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "US_RIGS": {
-      "value": 608,
+      "value": 612,
       "unit": "rigs",
-      "change_1w": 0,
+      "change_1w": 4,
       "change_4w": 11,
       "score": 76,
       "manual": false,
       "source": "AOGR / Baker Hughes data",
-      "source_date": "2026-12-11",
-      "change_1m": 1.16
+      "source_date": "2026-12-18",
+      "change_1m": 0.82
     },
     "OIL_RIGS": {
-      "value": 472,
+      "value": 476,
       "unit": "rigs",
-      "change_1w": 0,
+      "change_1w": 4,
       "change_4w": 9,
       "score": 78,
       "manual": false,
       "source": "AOGR / Baker Hughes data",
-      "source_date": "2026-12-11",
-      "change_1m": 1.94
+      "source_date": "2026-12-18",
+      "change_1m": 1.49
     },
     "US_HRC": {
       "value": 1400.0,
@@ -146,21 +148,21 @@
   "stocks": {
     "세아제강": {
       "ticker": "306200.KS",
-      "price": 115700.0,
-      "change_1w": 1.4,
-      "change_1m": 3.4
+      "price": 115800.0,
+      "change_1w": 1.49,
+      "change_1m": 3.49
     },
     "넥스틸": {
       "ticker": "092790.KS",
-      "price": 9300.0,
-      "change_1w": 11.64,
-      "change_1m": 19.38
+      "price": 9160.0,
+      "change_1w": 9.96,
+      "change_1m": 17.59
     },
     "휴스틸": {
       "ticker": "005010.KS",
-      "price": 3020.0,
-      "change_1w": 2.72,
-      "change_1m": 13.75
+      "price": 3000.0,
+      "change_1w": 2.04,
+      "change_1m": 12.99
     }
   },
   "score": {
@@ -214,7 +216,6 @@
       73
     ],
     "labels": [
-      "12-03",
       "12-04",
       "12-05",
       "12-06",
@@ -226,7 +227,8 @@
       "12-13",
       "12-16",
       "12-17",
-      "12-18"
+      "12-18",
+      "12-19"
     ]
   },
   "shale_cycle": {
@@ -254,25 +256,25 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "url": "Yahoo Finance",
         "error": null
       },
       "Rig Count": {
         "status": "AUTO",
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "url": "https://www.aogr.com/web-exclusives/us-rig-count/2026",
         "error": null
       },
@@ -283,10 +285,10 @@
         "error": null
       },
       "EIA STEO": {
-        "status": "AUTO",
+        "status": "STALE/FALLBACK",
         "date": "2026-11",
-        "url": "https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180",
-        "error": null
+        "url": null,
+        "error": "403 Client Error: Forbidden for url: https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RI"
       },
       "HP IR": {
         "status": "AUTO",
