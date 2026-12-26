@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-26T11:14:59+09:00",
+    "last_updated": "2026-12-27T03:15:01+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [
       "EIA STEO auto: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180"
@@ -9,19 +9,19 @@
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -89,10 +89,10 @@
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1336.25,
+      "value": 1332.78,
       "unit": "KRW",
-      "change_1w": -1.25,
-      "change_1m": -0.48,
+      "change_1w": -0.45,
+      "change_1m": -0.76,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
@@ -210,13 +210,12 @@
       73,
       73,
       73,
-      73,
+      72,
       72,
       72,
       72
     ],
     "labels": [
-      "12-11",
       "12-12",
       "12-13",
       "12-16",
@@ -228,7 +227,8 @@
       "12-23",
       "12-24",
       "12-25",
-      "12-26"
+      "12-26",
+      "12-27"
     ]
   },
   "shale_cycle": {
@@ -256,19 +256,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "url": "Yahoo Finance",
         "error": null
       },
