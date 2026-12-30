@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2026-12-29T13:11:53+09:00",
+    "last_updated": "2026-12-30T11:38:15+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [
       "EIA STEO auto: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-11&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180"
@@ -9,19 +9,19 @@
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -71,28 +71,28 @@
   },
   "market": {
     "WTI": {
-      "value": 80.92,
+      "value": 78.33,
       "unit": "$/bbl",
-      "change_1w": -0.41,
-      "change_1m": -3.3,
+      "change_1w": -4.41,
+      "change_1m": -5.72,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 89.09,
+      "value": 86.42,
       "unit": "$/bbl",
-      "change_1w": -1.03,
-      "change_1m": -5.83,
+      "change_1w": -4.62,
+      "change_1m": -9.45,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "USDKRW": {
-      "value": 1332.28,
+      "value": 1335.8,
       "unit": "KRW",
-      "change_1w": -0.75,
-      "change_1m": -0.84,
+      "change_1w": 0.32,
+      "change_1m": 0.33,
       "score": 70,
       "manual": false,
       "source": "Yahoo Finance"
@@ -100,7 +100,7 @@
     "US_RIGS": {
       "value": 614,
       "unit": "rigs",
-      "change_1w": 2,
+      "change_1w": 0,
       "change_4w": 11,
       "score": 76,
       "manual": false,
@@ -111,7 +111,7 @@
     "OIL_RIGS": {
       "value": 477,
       "unit": "rigs",
-      "change_1w": 1,
+      "change_1w": 0,
       "change_4w": 9,
       "score": 78,
       "manual": false,
@@ -148,21 +148,21 @@
   "stocks": {
     "세아제강": {
       "ticker": "306200.KS",
-      "price": 118500.0,
-      "change_1w": 2.42,
-      "change_1m": 13.07
+      "price": 119000.0,
+      "change_1w": 0.42,
+      "change_1m": 13.33
     },
     "넥스틸": {
       "ticker": "092790.KS",
-      "price": 8740.0,
-      "change_1w": 4.67,
-      "change_1m": 16.53
+      "price": 8950.0,
+      "change_1w": 6.93,
+      "change_1m": 14.3
     },
     "휴스틸": {
       "ticker": "005010.KS",
-      "price": 3065.0,
-      "change_1w": 5.69,
-      "change_1m": 22.6
+      "price": 3110.0,
+      "change_1w": 6.51,
+      "change_1m": 21.48
     }
   },
   "score": {
@@ -208,7 +208,7 @@
       73,
       73,
       73,
-      73,
+      72,
       72,
       72,
       72,
@@ -216,7 +216,6 @@
       72
     ],
     "labels": [
-      "12-13",
       "12-16",
       "12-17",
       "12-18",
@@ -228,7 +227,8 @@
       "12-25",
       "12-26",
       "12-27",
-      "12-29"
+      "12-29",
+      "12-30"
     ]
   },
   "shale_cycle": {
@@ -256,19 +256,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "url": "Yahoo Finance",
         "error": null
       },
