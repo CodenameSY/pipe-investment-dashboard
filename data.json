@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "v5.7",
-    "last_updated": "2027-01-01T11:40:13+09:00",
+    "last_updated": "2027-01-02T11:38:52+09:00",
     "mode": "v5.7 rig-count mirror automation + EIA/IR/HRC auto + manual OCTG/FSC/qualitative inputs",
     "errors": [
       "EIA STEO auto: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/steo/data/?api_key=DEMO_KEY&frequency=monthly&data%5B0%5D=value&facets%5BseriesId%5D%5B%5D=DUCSPM&facets%5BseriesId%5D%5B%5D=NWCPM&facets%5BseriesId%5D%5B%5D=RIGSPM&end=2026-12&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=180"
@@ -9,19 +9,19 @@
     "source_status": {
       "WTI": {
         "status": "AUTO",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "url": "Yahoo Finance",
         "error": null
       },
@@ -71,19 +71,19 @@
   },
   "market": {
     "WTI": {
-      "value": 80.64,
+      "value": 80.87,
       "unit": "$/bbl",
-      "change_1w": -0.8,
-      "change_1m": -6.68,
+      "change_1w": -0.52,
+      "change_1m": -6.41,
       "score": 72,
       "manual": false,
       "source": "Yahoo Finance"
     },
     "BRENT": {
-      "value": 90.26,
+      "value": 90.33,
       "unit": "$/bbl",
-      "change_1w": -0.43,
-      "change_1m": -4.78,
+      "change_1w": -0.35,
+      "change_1m": -4.71,
       "score": 65,
       "manual": false,
       "source": "Yahoo Finance"
@@ -205,7 +205,7 @@
       73,
       73,
       73,
-      73,
+      72,
       72,
       72,
       72,
@@ -216,7 +216,6 @@
       72
     ],
     "labels": [
-      "12-18",
       "12-19",
       "12-20",
       "12-22",
@@ -228,7 +227,8 @@
       "12-29",
       "12-30",
       "12-31",
-      "01-01"
+      "01-01",
+      "01-02"
     ]
   },
   "shale_cycle": {
@@ -256,19 +256,19 @@
     "sources": {
       "WTI": {
         "status": "AUTO",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "url": "Yahoo Finance",
         "error": null
       },
       "BRENT": {
         "status": "AUTO",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "url": "Yahoo Finance",
         "error": null
       },
       "USDKRW": {
         "status": "AUTO",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "url": "Yahoo Finance",
         "error": null
       },
